@@ -12,4 +12,4 @@ end
 
 gem "i18n", "~> 1.15"
 
-gem "rubocop", "~> 1.92", :group => :development
+gem "rubocop", "~> 1.93", :group => :development
